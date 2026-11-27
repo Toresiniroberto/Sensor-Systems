@@ -1,0 +1,30 @@
+# Build output
+build/
+Debug/
+Release/
+cmake-build-*/
+
+# ST libraries: regenerate with STM32CubeMX from the .ioc file
+Drivers/
+Middlewares/
+
+# IDE / tool files
+.cache/
+.clangd
+.idea/
+.vscode/
+.settings/
+.mxproject
+
+# Objects and binaries
+*.o
+*.d
+*.elf
+*.map
+*.su
+*.cyclo
+*.bin
+*.hex
+
+# OS
+.DS_Store
