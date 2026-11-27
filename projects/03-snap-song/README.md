@@ -12,4 +12,4 @@
 
 **Result.** One snap starts the song, which plays all notes with correct relative durations and stops by itself; extra snaps during playback are ignored.
 
-**Contents.** `firmware/` (Core, CMake files), `report.pdf`.
+**Contents.** `firmware/` (Core, `.ioc`, CMake files), `report.pdf`.
